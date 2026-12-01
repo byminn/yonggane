@@ -1,8 +1,3 @@
-.product-copy .text-link, .product-actions .text-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-}
 .package-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
@@ -28,8 +23,7 @@
   font-weight: 700;
   word-break: keep-all;
 }
-.product-actions { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 1rem; }
-.product-card > .catalog-serving {
+.product-card-link > .catalog-serving {
   aspect-ratio: 4 / 3;
   object-fit: cover;
   object-position: center 56%;
@@ -76,3 +70,10 @@
 @media (max-width: 720px) {
   .product-grid, .product-detail-media { grid-template-columns: 1fr; }
 }
+.product-card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.product-card-link:hover h3 { color: var(--sea); }
+.product-card-link:focus-visible { outline: 3px solid var(--sea); outline-offset: -3px; }
