@@ -1,0 +1,39 @@
+.product-card > .catalog-package {
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: #f1f3ef;
+}
+.product-copy .text-link, .product-actions .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.package-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+.package-gallery figure {
+  max-width: 32rem;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #fff;
+}
+.package-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+.package-gallery figcaption {
+  padding: .85rem 1rem;
+  font-weight: 700;
+  word-break: keep-all;
+}
+.product-actions { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 1rem; }
+@media (max-width: 385px) {
+  .product-grid { grid-template-columns: 1fr; }
+}
