@@ -150,11 +150,6 @@
   .production-foundations ul { grid-template-columns: 1fr; }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .production-foundations[data-reveal="shown"] ul {
-    animation: section-rise .85s .1s cubic-bezier(.2,.68,.25,1) both;
-  }
-}
 
 .company-business-grid {
   display: grid;

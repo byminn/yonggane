@@ -50,7 +50,7 @@
 
   main > section[data-reveal="shown"]:not(.hero, .band, .cta),
   .band[data-reveal="shown"] > .split > div,
-  .band[data-reveal="shown"] > .wrap:not(.split) > :is(.kicker, h2, .lead, .records, .product-category-grid, .contact-channel, form, .wholesale-product, .visit-info),
+  .band[data-reveal="shown"] > .wrap:not(.split) > :is(.kicker, h2, .lead, .records, form, .wholesale-product, .visit-info),
   .cta[data-reveal="shown"] > .wrap {
     animation: section-rise 1s cubic-bezier(.2,.68,.25,1) both;
   }
@@ -59,14 +59,15 @@
     animation: photo-reveal 1.2s .12s cubic-bezier(.2,.68,.25,1) both;
   }
 
-  .band[data-reveal="shown"] :is(.card, .product-card, .certificate-grid > li, .country-grid > article),
   .band[data-reveal="shown"] .visit-map {
     animation: section-rise .9s .15s cubic-bezier(.2,.68,.25,1) both;
   }
 
-  .band[data-reveal="shown"] .card:nth-child(2) { animation-delay: .25s; }
-  .band[data-reveal="shown"] .card:nth-child(3) { animation-delay: .35s; }
-  .band[data-reveal="shown"] .card:nth-child(4) { animation-delay: .45s; }
+  [data-card-reveal="pending"]:not(:focus-within) { opacity: 0; }
+
+  [data-card-reveal="shown"] {
+    animation: section-rise .65s cubic-bezier(.2,.68,.25,1) both;
+  }
 
   @keyframes section-rise {
     from { opacity: 0; translate: 0 clamp(36px, 6vw, 72px); }
