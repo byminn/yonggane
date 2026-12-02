@@ -5,7 +5,8 @@
   padding-top: clamp(1.5rem, 5vw, 4rem);
 }
 #retail, #abalone { scroll-margin-top: 6rem; }
-.catalog-heading + #retail { padding-top: clamp(2rem, 4.5vw, 4rem); }
+#retail > .wrap, #abalone .wholesale-product { margin-top: 1.5rem; }
+#abalone .wholesale-product { align-items: start; }
 #retail .product-grid { margin-top: 1rem; }
 .contact-channel {
   align-self: start;

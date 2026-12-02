@@ -70,7 +70,6 @@
   font-size: .85rem;
   font-variant-numeric: tabular-nums;
 }
-.wholesale-product { margin-top: 1.5rem; }
 @media (max-width: 720px) {
   .product-grid { grid-template-columns: 1fr; }
 }
