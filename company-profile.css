@@ -280,3 +280,34 @@
     to { opacity: 1; }
   }
 }
+
+.company-standard-heading {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+.company-standard-heading h3 { word-break: keep-all; }
+.company-standard-mark {
+  display: grid;
+  flex: 0 0 4.2rem;
+  height: 3.8rem;
+  place-items: center;
+}
+.company-standard-mark img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+.company-mark-text {
+  display: grid;
+  min-height: 2.65rem;
+  width: 100%;
+  place-items: center;
+  padding: .2rem;
+  border-radius: 5px;
+  background: var(--mist);
+  color: var(--sea);
+  font-size: .75rem;
+  font-weight: 750;
+}
