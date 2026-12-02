@@ -11,11 +11,13 @@ if (homeMotion.matches && 'IntersectionObserver' in window) {
     }
   }, { rootMargin: '0px 0px -64px 0px' });
 
+  const scrollTargets = [];
   for (const section of sections) {
     section.dataset.reveal = 'pending';
     const target = section.querySelector(':scope > .wrap') ?? section;
     sectionByTarget.set(target, section);
-    sectionObserver.observe(target);
+    if (section.matches('.hero')) sectionObserver.observe(target);
+    else scrollTargets.push(target);
   }
 
   const cards = document.querySelectorAll(
@@ -37,6 +39,16 @@ if (homeMotion.matches && 'IntersectionObserver' in window) {
 
   for (const card of cards) {
     card.dataset.cardReveal = 'pending';
-    cardObserver.observe(card);
+  }
+
+  const observeScrollContent = () => {
+    for (const target of scrollTargets) sectionObserver.observe(target);
+    for (const card of cards) cardObserver.observe(card);
+  };
+
+  if (window.scrollY > 0 || document.documentElement.scrollHeight <= window.innerHeight) {
+    observeScrollContent();
+  } else {
+    window.addEventListener('scroll', observeScrollContent, { once: true, passive: true });
   }
 }
