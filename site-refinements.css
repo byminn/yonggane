@@ -21,9 +21,12 @@
   padding-top: clamp(1.25rem, 4vw, 3.25rem);
 }
 .catalog-jump {
+  position: static;
+  background: none;
+  box-shadow: none;
   flex-wrap: wrap;
   gap: .5rem;
-  padding-block: .85rem 0;
+  padding: .85rem 0 0;
 }
 .catalog-jump a {
   display: inline-flex;
