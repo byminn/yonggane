@@ -16,8 +16,7 @@
   margin: .55rem 0 0;
 }
 .page-intro .kicker { margin-bottom: .45rem; }
-.page-intro + .breadcrumb + .band,
-.page-intro + .contact-band {
+.page-intro + .band {
   padding-top: clamp(1.25rem, 4vw, 3.25rem);
 }
 .catalog-jump {
