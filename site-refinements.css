@@ -19,21 +19,8 @@
 .page-intro + .band {
   padding-top: clamp(1.25rem, 4vw, 3.25rem);
 }
-.catalog-jump {
-  position: static;
-  background: none;
-  box-shadow: none;
-  flex-wrap: wrap;
-  gap: .5rem;
-  padding: .85rem 0 0;
-}
-.catalog-jump a {
-  display: inline-flex;
-  align-items: center;
-  padding: .4rem .8rem;
-}
 #retail, #abalone { scroll-margin-top: 6rem; }
-.catalog-jump + #retail { padding-top: clamp(1rem, 2.8vw, 2.5rem); }
+.catalog-heading + #retail { padding-top: clamp(1rem, 2.8vw, 2.5rem); }
 #retail .product-grid { margin-top: 1rem; }
 .contact-channel {
   align-self: start;
