@@ -136,24 +136,34 @@
 
 .production-foundations ul {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1rem;
   margin: 1.75rem 0 0;
   padding: 0;
   list-style: none;
 }
 .production-foundations li {
-  padding: clamp(1rem, 2.5vw, 2rem);
+  overflow: hidden;
   border: 1px solid var(--line);
   border-radius: .75rem;
   background: var(--mist);
 }
+.production-foundations li img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+.production-foundations li > div { padding: clamp(.95rem, 1.8vw, 1.35rem); }
 .production-foundations p {
   margin-top: .55rem;
   color: var(--muted);
   word-break: keep-all;
 }
-@media (max-width: 680px) {
+.production-foundations .foundation-photo-note { font-size: .85rem; }
+@media (max-width: 850px) {
+  .production-foundations ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
   .production-foundations ul { grid-template-columns: 1fr; }
 }
 
