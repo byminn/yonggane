@@ -166,7 +166,6 @@
   list-style: none;
 }
 .company-supply-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.company-business .button { margin-top: 1.25rem; }
 .company-sales-growth { margin-top: .65rem; }
 .company-sales-growth strong {
   margin-left: .3rem;
