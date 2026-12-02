@@ -300,3 +300,6 @@
   aspect-ratio: auto;
   object-fit: contain;
 }
+
+.company-supply-grid > .card > img { height: auto; }
+.company-supply-note { margin-top: .85rem; }
