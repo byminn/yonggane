@@ -5,11 +5,11 @@ if (homeMotion.matches && 'IntersectionObserver' in window) {
   const sectionByTarget = new Map();
   const sectionObserver = new IntersectionObserver((entries) => {
     for (const entry of entries) {
-      if (!entry.isIntersecting && entry.boundingClientRect.bottom > 0) continue;
+      if (!entry.isIntersecting) continue;
       sectionByTarget.get(entry.target).dataset.reveal = 'shown';
       sectionObserver.unobserve(entry.target);
     }
-  });
+  }, { rootMargin: '0px 0px -64px 0px' });
 
   for (const section of sections) {
     section.dataset.reveal = 'pending';
@@ -28,17 +28,12 @@ if (homeMotion.matches && 'IntersectionObserver' in window) {
     let position = 0;
     for (const entry of entries) {
       const card = entry.target;
-      if (entry.isIntersecting) {
-        card.style.setProperty('--card-delay', `${position++ * 85}ms`);
-        card.dataset.cardReveal = 'shown';
-      } else if (entry.boundingClientRect.bottom <= 0) {
-        card.dataset.cardReveal = 'passed';
-      } else {
-        continue;
-      }
+      if (!entry.isIntersecting) continue;
+      card.style.setProperty('--card-delay', `${position++ * 85}ms`);
+      card.dataset.cardReveal = 'shown';
       cardObserver.unobserve(card);
     }
-  });
+  }, { rootMargin: '0px 0px -112px 0px' });
 
   for (const card of cards) {
     card.dataset.cardReveal = 'pending';
