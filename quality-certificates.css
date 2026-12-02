@@ -97,7 +97,7 @@
   background: #e8f1ed;
 }
 .certificate-library .certificate-card img {
-  width: 100%;
+  width: min(100%, 15.5rem);
   aspect-ratio: 3 / 4;
   object-fit: contain;
   border: 0;
@@ -105,7 +105,7 @@
 }
 .certificate-library .certificate-caption {
   align-content: start;
-  min-height: 3.25rem;
+  min-height: 2.75rem;
   margin: 0;
   padding: .1rem .35rem .35rem;
   text-align: center;
@@ -119,4 +119,8 @@
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
+}
+
+@media (max-width: 720px) {
+  .certificate-library .certificate-card img { width: min(100%, 12.5rem); }
 }
