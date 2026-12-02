@@ -80,7 +80,6 @@
   border-radius: 3px;
 }
 .company-steps li img { aspect-ratio: 4 / 3; object-fit: cover; }
-.company-steps .step-product img { object-fit: contain; background: #f2f4ef; }
 .company-steps li > div { padding: 1rem; }
 .company-steps li > div::before {
   content: counter(production, decimal-leading-zero);
@@ -178,7 +177,7 @@
   padding: clamp(1rem, 2.5vw, 1.55rem);
   border: 1px solid var(--line);
   border-radius: 5px;
-  background: #f5f3ec;
+  background: var(--panel-gray);
 }
 .company-sales-chart figcaption { font-weight: 800; }
 .company-sales-chart figcaption span { color: var(--muted); font-size: .85rem; font-weight: 500; }

@@ -5,6 +5,7 @@
   --mist:#eef3ef;
   --line:#d9e4de;
   --paper:#fff;
+  --panel-gray:#f2f2f2;
   font-family:Pretendard,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
   color:var(--ink);
   background:var(--paper);
@@ -78,7 +79,8 @@ nav a:last-child{border:1px solid var(--line);border-radius:4px;padding-inline:1
 .cta h2{font-size:clamp(1.5rem,2.55vw,2.15rem)}
 .cta p{margin-top:12px;color:#deeee8}
 .cta a{flex-shrink:0}
-footer{background:var(--paper);padding:35px 0}
+footer{background:var(--paper);border-top:1px solid var(--line);padding:35px 0}
+main:not(.certificate-library):has(> section:is(.soft,.hero):last-of-type) + footer{border-top:0}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .foot-brand{font-size:1.32rem;font-weight:850}
 footer p{color:var(--muted);font-size:.91rem;margin-top:4px}
