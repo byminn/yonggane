@@ -89,12 +89,11 @@
   padding: clamp(.7rem, 1.4vw, 1rem);
   border: 1px solid #d7e3dd;
   border-radius: .8rem;
-  background: #f0f5f3;
+  background: #fff;
   color: var(--ink);
 }
 .certificate-library .certificate-card:hover {
   border-color: var(--sea);
-  background: #e8f1ed;
 }
 .certificate-library .certificate-card img {
   width: min(100%, 15.5rem);
@@ -111,6 +110,10 @@
   text-align: center;
   word-break: keep-all;
   overflow-wrap: anywhere;
+}
+.certificate-library .certificate-caption strong {
+  font-size: .95rem;
+  font-weight: 500;
 }
 .certificate-library .certificate-caption > span {
   position: absolute;
