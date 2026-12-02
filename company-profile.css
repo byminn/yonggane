@@ -156,3 +156,73 @@
     animation: section-rise .85s .1s cubic-bezier(.2,.68,.25,1) both;
   }
 }
+
+.company-business-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.company-supply-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.company-business .button { margin-top: 1.25rem; }
+.company-sales {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.6fr);
+  align-items: stretch;
+  gap: 1rem;
+  margin: 1.5rem 0 .75rem;
+}
+.company-sales-facts {
+  display: grid;
+  gap: .75rem;
+  margin: 0;
+}
+.company-sales-facts > div,
+.company-sales-chart {
+  padding: clamp(1rem, 2.5vw, 1.55rem);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--mist);
+}
+.company-sales-facts dd {
+  margin: .2rem 0 0;
+  color: var(--sea);
+  font-size: clamp(1.6rem, 3vw, 2.15rem);
+  font-weight: 800;
+}
+.company-sales-chart { margin: 0; background: #fff; }
+.company-sales-chart figcaption { font-weight: 800; }
+.company-sales-chart ul {
+  display: grid;
+  gap: .9rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.company-sales-chart li {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  align-items: center;
+  gap: .7rem;
+}
+.company-sales-meter {
+  display: block;
+  height: .7rem;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--mist);
+}
+.company-sales-meter > span {
+  display: block;
+  width: var(--share);
+  height: 100%;
+  background: #237269;
+}
+@media (max-width: 850px) {
+  .company-business-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 590px) {
+  .company-business-grid, .company-sales { grid-template-columns: 1fr; }
+}
