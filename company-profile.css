@@ -283,6 +283,7 @@
 
 .company-standard-heading {
   display: flex;
+  min-height: 3.8rem;
   align-items: center;
   gap: .75rem;
 }
@@ -298,16 +299,4 @@
   height: 100%;
   aspect-ratio: auto;
   object-fit: contain;
-}
-.company-mark-text {
-  display: grid;
-  min-height: 2.65rem;
-  width: 100%;
-  place-items: center;
-  padding: .2rem;
-  border-radius: 5px;
-  background: var(--mist);
-  color: var(--sea);
-  font-size: .75rem;
-  font-weight: 750;
 }
