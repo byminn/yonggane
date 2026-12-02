@@ -133,3 +133,26 @@
 @media (max-width: 680px) and (prefers-reduced-motion: no-preference) {
   .timeline-animated li:nth-child(n) { --milestone-shift: 0px; }
 }
+
+.production-foundations ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.production-foundations li {
+  padding: clamp(1rem, 2.5vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: var(--mist);
+}
+.production-foundations p {
+  margin-top: .55rem;
+  color: var(--muted);
+  word-break: keep-all;
+}
+@media (max-width: 680px) {
+  .production-foundations ul { grid-template-columns: 1fr; }
+}
