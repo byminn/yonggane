@@ -11,7 +11,7 @@
   max-width: 13ch;
   line-height: 1.22;
 }
-.brand-table { background: #f7f5ee; }
+.brand-table { background: #fff; }
 .brand-table .button { margin-top: 1.5rem; }
 .brand-table img { height: auto; aspect-ratio: 4 / 3; }
 @media (max-width: 720px) {
