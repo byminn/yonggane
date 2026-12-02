@@ -1,23 +1,8 @@
 .hero.home::before {
   background: linear-gradient(90deg, #061d1fee 0%, #092123ae 37%, #09212330 66%, #0921230f 100%);
 }
-.page-intro {
-  border-bottom: 1px solid var(--line);
-  background: var(--mist);
-  padding-block: clamp(1.6rem, 4vw, 3.25rem);
-}
-.page-intro h1 {
-  font-size: clamp(1.9rem, 4vw, 3.35rem);
-  line-height: 1.15;
-  word-break: keep-all;
-}
-.page-intro .lead {
-  font-size: clamp(1rem, 1.6vw, 1.12rem);
-  margin: .55rem 0 0;
-}
-.page-intro .kicker { margin-bottom: .45rem; }
-.page-intro + .band {
-  padding-top: clamp(1.25rem, 4vw, 3.25rem);
+.hero.sub + .band {
+  padding-top: clamp(1.5rem, 5vw, 4rem);
 }
 #retail, #abalone { scroll-margin-top: 6rem; }
 .catalog-heading + #retail { padding-top: clamp(1rem, 2.8vw, 2.5rem); }
