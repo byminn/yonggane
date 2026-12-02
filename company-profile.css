@@ -178,7 +178,7 @@
   padding: clamp(1rem, 2.5vw, 1.55rem);
   border: 1px solid var(--line);
   border-radius: 5px;
-  background: #fff;
+  background: #f5f3ec;
 }
 .company-sales-chart figcaption { font-weight: 800; }
 .company-sales-chart figcaption span { color: var(--muted); font-size: .85rem; font-weight: 500; }
