@@ -55,6 +55,13 @@ document.addEventListener('click', (event) => {
   }
 });
 
+navigation.addEventListener('click', (event) => {
+  const link = event.target.closest('a');
+  if (!link || link.pathname !== location.pathname || !link.hash) return;
+  groups.forEach((group) => { group.open = false; });
+  setMenu(false);
+});
+
 navigation.addEventListener('keydown', (event) => {
   const group = event.target.closest('.nav-group[open]');
   if (event.key === 'Escape' && group) {
