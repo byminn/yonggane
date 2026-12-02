@@ -78,7 +78,7 @@ nav a:last-child{border:1px solid var(--line);border-radius:4px;padding-inline:1
 .cta h2{font-size:clamp(1.5rem,2.55vw,2.15rem)}
 .cta p{margin-top:12px;color:#deeee8}
 .cta a{flex-shrink:0}
-footer{background:#e8efea;padding:35px 0}
+footer{background:var(--paper);padding:35px 0}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .foot-brand{font-size:1.32rem;font-weight:850}
 footer p{color:var(--muted);font-size:.91rem;margin-top:4px}
