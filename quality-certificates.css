@@ -71,3 +71,10 @@
 @media (max-width: 720px) {
   .certificate-grid { grid-template-columns: 1fr; }
 }
+
+.certificate-subheading { margin-top: 2rem; }
+.certificate-card { align-content: start; }
+.certificate-card img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
