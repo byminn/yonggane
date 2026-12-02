@@ -48,8 +48,9 @@
     opacity: 1;
   }
 
+  main > section[data-reveal="shown"]:not(.hero, .band, .cta),
   .band[data-reveal="shown"] > .split > div,
-  .band[data-reveal="shown"] > .wrap:not(.split) > :is(.kicker, h2),
+  .band[data-reveal="shown"] > .wrap:not(.split) > :is(.kicker, h2, .lead, .records, .product-category-grid, .contact-channel, form, .wholesale-product, .visit-info),
   .cta[data-reveal="shown"] > .wrap {
     animation: section-rise 1s cubic-bezier(.2,.68,.25,1) both;
   }
@@ -58,7 +59,8 @@
     animation: photo-reveal 1.2s .12s cubic-bezier(.2,.68,.25,1) both;
   }
 
-  .band[data-reveal="shown"] .card {
+  .band[data-reveal="shown"] :is(.card, .product-card, .certificate-grid > li, .country-grid > article),
+  .band[data-reveal="shown"] .visit-map {
     animation: section-rise .9s .15s cubic-bezier(.2,.68,.25,1) both;
   }
 
