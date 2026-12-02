@@ -143,7 +143,7 @@
   list-style: none;
 }
 .production-foundations li img { height: auto; }
-.production-foundations .foundation-photo-note { font-size: .85rem; }
+.production-foundations .foundation-photo-note { margin-top: .85rem; font-size: .85rem; }
 @media (max-width: 850px) {
   .production-foundations ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
