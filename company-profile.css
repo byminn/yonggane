@@ -264,3 +264,29 @@
 @media (max-width: 590px) {
   .company-business-grid, .company-sales { grid-template-columns: 1fr; }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .company-sales-plot li:nth-child(2) { --bar-delay: .17s; }
+  .company-sales-plot li:nth-child(3) { --bar-delay: .34s; }
+
+  .company-sales-plot[data-growth="pending"] .company-sales-meter {
+    transform: scaleY(0);
+  }
+  .company-sales-plot[data-growth="pending"] strong { opacity: 0; }
+
+  .company-sales-plot[data-growth="shown"] .company-sales-meter {
+    transform-origin: center bottom;
+    animation: company-sales-grow .8s var(--bar-delay, 0s) cubic-bezier(.2,.67,.29,1) both;
+  }
+  .company-sales-plot[data-growth="shown"] strong {
+    animation: company-sales-value .22s calc(var(--bar-delay, 0s) + .8s) ease-out both;
+  }
+  @keyframes company-sales-grow {
+    from { transform: scaleY(0); }
+    to { transform: scaleY(1); }
+  }
+  @keyframes company-sales-value {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}
