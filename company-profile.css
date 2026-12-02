@@ -194,31 +194,69 @@
 }
 .company-sales-chart { margin: 0; background: #fff; }
 .company-sales-chart figcaption { font-weight: 800; }
-.company-sales-chart ul {
+.company-sales-chart figcaption span { color: var(--muted); font-size: .85rem; font-weight: 500; }
+.company-sales-plot {
+  position: relative;
+  height: clamp(13rem, 27vw, 19rem);
+  margin: 1.25rem 0 2.25rem 2rem;
+}
+.company-sales-scale {
+  position: absolute;
+  inset: 0;
+  color: var(--muted);
+  font-size: .78rem;
+}
+.company-sales-scale span {
+  position: absolute;
+  right: 0;
+  bottom: var(--level);
+  left: -2rem;
   display: grid;
-  gap: .9rem;
-  margin: 1rem 0 0;
+  grid-template-columns: 1.55rem 1fr;
+  text-align: right;
+  align-items: center;
+  gap: .45rem;
+  transform: translateY(50%);
+  font-variant-numeric: tabular-nums;
+}
+.company-sales-scale span::after {
+  content: "";
+  border-bottom: 1px solid var(--line);
+}
+.company-sales-chart ul {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  height: 100%;
+  gap: .5rem;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 .company-sales-chart li {
-  display: grid;
-  grid-template-columns: max-content minmax(0, 1fr) max-content;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
   align-items: center;
-  gap: .7rem;
+  text-align: center;
+}
+.company-sales-year {
+  position: absolute;
+  top: calc(100% + .45rem);
+  font-size: .9rem;
+}
+.company-sales-chart strong {
+  margin-bottom: .25rem;
+  font-size: clamp(.8rem, 2vw, 1rem);
+  white-space: nowrap;
 }
 .company-sales-meter {
-  display: block;
-  height: .7rem;
-  overflow: hidden;
-  border-radius: 4px;
-  background: var(--mist);
-}
-.company-sales-meter > span {
-  display: block;
-  width: var(--share);
-  height: 100%;
-  background: #237269;
+  flex: none;
+  width: min(62%, 4.6rem);
+  height: var(--share);
+  border-radius: .45rem .45rem 0 0;
+  background: #b8322a;
 }
 @media (max-width: 850px) {
   .company-business-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
