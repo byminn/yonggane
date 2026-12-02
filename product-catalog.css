@@ -77,3 +77,16 @@
 }
 .product-card-link:hover h3 { color: var(--sea); }
 .product-card-link:focus-visible { outline: 3px solid var(--sea); outline-offset: -3px; }
+
+.catalog-arrow {
+  display: inline-block;
+  margin-left: .15em;
+  color: #235d53;
+  font-size: .8em;
+  vertical-align: .09em;
+}
+.product-card-link:hover { background: var(--mist); }
+@media (max-width: 720px) {
+  #retail .product-card-link > .catalog-serving { aspect-ratio: 16 / 9; }
+  #retail .product-copy { padding: .8rem 1rem; }
+}

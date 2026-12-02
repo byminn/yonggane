@@ -1,0 +1,56 @@
+.hero.home::before {
+  background: linear-gradient(90deg, #061d1fee 0%, #092123ae 37%, #09212330 66%, #0921230f 100%);
+}
+.page-intro {
+  border-bottom: 1px solid var(--line);
+  background: var(--mist);
+  padding-block: clamp(1.6rem, 4vw, 3.25rem);
+}
+.page-intro h1 {
+  font-size: clamp(1.9rem, 4vw, 3.35rem);
+  line-height: 1.15;
+  word-break: keep-all;
+}
+.page-intro .lead {
+  font-size: clamp(1rem, 1.6vw, 1.12rem);
+  margin: .55rem 0 0;
+}
+.page-intro .kicker { margin-bottom: .45rem; }
+.page-intro + .breadcrumb + .band,
+.page-intro + .contact-band {
+  padding-top: clamp(1.25rem, 4vw, 3.25rem);
+}
+.catalog-jump {
+  flex-wrap: wrap;
+  gap: .5rem;
+  padding-block: .85rem 0;
+}
+.catalog-jump a {
+  display: inline-flex;
+  align-items: center;
+  padding: .4rem .8rem;
+}
+#retail, #abalone { scroll-margin-top: 6rem; }
+.catalog-jump + #retail { padding-top: clamp(1rem, 2.8vw, 2.5rem); }
+#retail .product-grid { margin-top: 1rem; }
+.contact-channel {
+  align-self: start;
+  padding: clamp(1rem, 3vw, 1.65rem);
+  background: var(--mist);
+  border-top: 3px solid var(--sea);
+  border-radius: 5px;
+}
+.contact-channel p { margin-block: .6rem 1rem; }
+.contact-channel .contact-address {
+  margin: .5rem 0 0;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+@media (max-width: 720px) {
+  .hero.home { min-height: 460px; }
+  .hero.home::before {
+    background: linear-gradient(105deg, #061d1fe6 0%, #092123a8 58%, #0921233d 100%);
+  }
+  .hero.home ~ .band { padding-block: 2.25rem; }
+  .contact-band .contact-grid { gap: 1.25rem; }
+}
