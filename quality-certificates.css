@@ -79,7 +79,6 @@
   object-fit: contain;
 }
 
-.certificate-library .band.soft { background: var(--paper); }
 .certificate-library .band .lead { max-width: none; }
 
 .certificate-library .certificate-grid {
@@ -95,6 +94,7 @@
   background: var(--panel-gray);
   color: var(--ink);
 }
+.certificate-library .soft .certificate-card { background: var(--paper); }
 .certificate-library .certificate-card:hover {
   border-color: var(--sea);
 }
