@@ -175,7 +175,6 @@
   font-weight: 800;
 }
 .company-sales-chart {
-  max-width: 54rem;
   margin: 1.2rem 0 .75rem;
   padding: clamp(1rem, 2.5vw, 1.55rem);
   border: 1px solid var(--line);
