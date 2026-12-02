@@ -167,32 +167,21 @@
 }
 .company-supply-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .company-business .button { margin-top: 1.25rem; }
-.company-sales {
-  display: grid;
-  grid-template-columns: minmax(0, .85fr) minmax(0, 1.6fr);
-  align-items: stretch;
-  gap: 1rem;
-  margin: 1.5rem 0 .75rem;
+.company-sales-growth { margin-top: .65rem; }
+.company-sales-growth strong {
+  margin-left: .3rem;
+  color: var(--sea);
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  font-weight: 800;
 }
-.company-sales-facts {
-  display: grid;
-  gap: .75rem;
-  margin: 0;
-}
-.company-sales-facts > div,
 .company-sales-chart {
+  max-width: 54rem;
+  margin: 1.2rem 0 .75rem;
   padding: clamp(1rem, 2.5vw, 1.55rem);
   border: 1px solid var(--line);
   border-radius: 5px;
-  background: var(--mist);
+  background: #fff;
 }
-.company-sales-facts dd {
-  margin: .2rem 0 0;
-  color: var(--sea);
-  font-size: clamp(1.6rem, 3vw, 2.15rem);
-  font-weight: 800;
-}
-.company-sales-chart { margin: 0; background: #fff; }
 .company-sales-chart figcaption { font-weight: 800; }
 .company-sales-chart figcaption span { color: var(--muted); font-size: .85rem; font-weight: 500; }
 .company-sales-plot {
@@ -262,7 +251,7 @@
   .company-business-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 590px) {
-  .company-business-grid, .company-sales { grid-template-columns: 1fr; }
+  .company-business-grid { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
